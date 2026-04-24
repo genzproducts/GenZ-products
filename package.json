@@ -1,0 +1,16 @@
+{
+  "name": "express-postgres-starter",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node scripts/gen-og-image.js && npm run migrate",
+    "migrate": "node migrate.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "openai": "^4.77.0",
+    "pg": "^8.11.3"
+  }
+}
